@@ -21,7 +21,9 @@ void loop() {
   delay(100);
   if (relayOn) {
     digitalWrite(RELAY, HIGH);
+    Serial.println("HIGH");
   } else {
     digitalWrite(RELAY, LOW);
+    Serial.println("LOW");
   }
 }
